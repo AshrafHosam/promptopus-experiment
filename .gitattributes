@@ -1,0 +1,2 @@
+# Files in lib are checked by Maven against their .sha1 files, so git must never change their line endings.
+lib/** -text

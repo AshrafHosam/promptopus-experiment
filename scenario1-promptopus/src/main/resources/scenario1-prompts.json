@@ -1,0 +1,12 @@
+{
+  "format": {
+    "json-only": {
+      "default": { "prompt": "Reply with a JSON object only." }
+    }
+  },
+  "tasks": {
+    "extract-order": {
+      "default": { "prompt": "Extract product, quantity and city from the text." }
+    }
+  }
+}

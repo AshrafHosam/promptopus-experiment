@@ -1,0 +1,15 @@
+{
+  "format": {
+    "answer-rule": {
+      "default": { "prompt": "Answer in English, in one line." }
+    }
+  },
+  "tasks": {
+    "summarize": {
+      "default": { "prompt": "Summarize the customer review.\n#@format.answer-rule@#" }
+    },
+    "classify": {
+      "default": { "prompt": "Classify the customer review as positive, negative or neutral.\n#@format.answer-rule@#" }
+    }
+  }
+}
